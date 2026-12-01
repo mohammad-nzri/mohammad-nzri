@@ -7,11 +7,11 @@ I'm a backend developer focused on building reliable, maintainable, and scalable
 ### 🛠 Tech Stack
 
 - **Languages:** C#, JavaScript
-- **Backend:** ASP.NET Core, ASP.NET Core Web API
-- **Databases:** MongoDB, SQL Server
+- **Backend:** ASP.NET Core, ASP.NET Core Web API, Entity Framework Core, SignalR, Hangfire
+- **Databases:** MongoDB, SQL Server, PostgreSQL, Redis
 - **Architecture:** Clean Architecture, MVC, Design Patterns
 - **Authentication:** JWT, Role-Based Access Control
-- **Tools:** Git, Docker, Swagger
+- **Tools:** Git, Docker, Swagger, GitHub Actions, xUnit
 
 ### 🚀 Featured Projects
 
