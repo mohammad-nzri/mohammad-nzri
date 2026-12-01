@@ -15,10 +15,10 @@ I'm a backend developer focused on building reliable, maintainable, and scalable
 
 ### 🚀 Featured Projects
 
-**ECommerce API**
+**[ECommerce API](https://github.com/mohammad-nzri/ECommerce)**
 A backend system for e-commerce operations, including authentication, product management, shopping carts, and order processing.
 
-**TaskFlow**
+**[TaskFlow](https://github.com/mohammad-nzri/TaskFlow)**
 A project management system featuring workspaces, teams, task management, role-based permissions, real-time notifications, and background processing.
 
 ### 🎯 Current Focus
